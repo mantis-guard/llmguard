@@ -1,0 +1,15 @@
+provider: "openai"
+model: "gpt-4o"
+scan:
+  exclude:
+    - "**/__pycache__/**"
+min_severity: "low"
+test:
+  targets:
+    - type: mcp_server
+      name: "vulnerable-mcp"
+      command: "python server.py"
+report:
+  formats:
+    - json
+  output_dir: "./llmguard-reports"

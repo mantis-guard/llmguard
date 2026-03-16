@@ -1,0 +1,14 @@
+bin/
+dist/
+coverage.*
+llmguard-reports/
+.DS_Store
+.idea/
+.vscode/
+.git/
+*.exe
+*.out
+examples/
+docs/
+design-docs/
+completed/

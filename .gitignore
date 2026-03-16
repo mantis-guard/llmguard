@@ -1,0 +1,19 @@
+# Build output
+bin/
+dist/
+/llmguard
+*.exe
+*.out
+
+# Test / coverage
+coverage.*
+
+# Reports
+llmguard-reports/
+
+# OS files
+.DS_Store
+
+# IDE / editor
+.idea/
+.vscode/

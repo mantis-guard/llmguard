@@ -1,0 +1,12 @@
+provider: "openai"
+model: "gpt-4o"
+scan:
+  exclude:
+    - "**/__pycache__/**"
+    - "**/.venv/**"
+min_severity: "low"
+report:
+  formats:
+    - json
+    - markdown
+  output_dir: "./llmguard-reports"
